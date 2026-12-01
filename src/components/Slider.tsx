@@ -126,6 +126,11 @@ export default function Slider({ mediaList }: { mediaList: SanityAsset[] }) {
                       alt=""
                       unoptimized
                     />
+                    {media.caption && (
+                      <p className="absolute bottom-[32px] left-0 w-full px-[10px] text-center text-[11px] uppercase leading-[96%] tracking-[4%]">
+                        {media.caption}
+                      </p>
+                    )}
                   </div>
                 </SwiperSlide>
               )
@@ -168,6 +173,11 @@ export default function Slider({ mediaList }: { mediaList: SanityAsset[] }) {
                       alt=""
                       unoptimized
                     />
+                    {media.caption && (
+                      <p className="absolute bottom-[10px] left-0 w-full px-[10px] text-center text-[12px] uppercase leading-[96%] tracking-[3.6%]">
+                        {media.caption}
+                      </p>
+                    )}
                   </div>
                 </SwiperSlide>
               )
